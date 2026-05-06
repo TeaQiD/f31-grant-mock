@@ -1,0 +1,5 @@
+platform,test,comparison,statistic,p_value,n,n_samples,notes
+TMT,spearman_correlation,mean_abundance vs missingness_rate,0.15410361960963123,4.3317165475072355e-64,11889,194,negative rho => MNAR / detection-limit structure
+TMT,kruskal_wallis,missingness_rate across low/medium/high abundance tertiles,236.33520597504432,4.7913961854503955e-52,11889,194,"median missingness: low=0.000, medium=0.000, high=0.000"
+RPPA,spearman_correlation,mean_abundance vs missingness_rate,-0.008782846774042159,0.8503423351976649,464,20,negative rho => MNAR / detection-limit structure
+RPPA,kruskal_wallis,missingness_rate across low/medium/high abundance tertiles,1.1466766073584616,0.5636406907277173,464,20,"median missingness: low=0.000, medium=0.000, high=0.000"

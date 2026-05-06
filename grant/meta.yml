@@ -1,0 +1,34 @@
+# Single source of truth for names and titles. Content files reference
+# this so the same string only needs to change in one place.
+
+applicant:
+  name: "Tianqing Feng"
+  program: "Ph.D., Materials Science and Engineering"
+
+title: "Missingness-Aware Multi-Omics Integration for Reproducible Disease Subtyping"
+
+sponsor:
+  name: "Dr. [Sponsor]"
+  title: "[Sponsor Title and Department]"
+  started: "08/2025"
+
+co_sponsor:
+  name: "Dr. [Co-Sponsor]"
+  title: "[Co-Sponsor Title and Department]"
+
+institution:
+  name: "University of Central Florida"
+  department: "Materials Science and Engineering"
+  training_program: "Materials Science and Engineering Ph.D. Program"
+  cancer_center: "UCF College of Medicine"
+
+committee_chair: "Dr. [Committee Chair]"
+
+cores:
+  imaging: "[Imaging Core]"
+  imaging_director: "[Core Director]"
+  histology: "[Histology Core]"
+
+fellowship:
+  start: "07/01/2026"
+  years: 3

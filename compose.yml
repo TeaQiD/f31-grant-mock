@@ -1,0 +1,8 @@
+services:
+  grant-builder:
+    build:
+      context: .
+      dockerfile: Containerfile
+    volumes:
+      - .:/work
+    working_dir: /work
